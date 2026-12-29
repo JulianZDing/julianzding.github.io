@@ -1,4 +1,4 @@
-# julianzding.github.io
+# julianzding.github.io [![pages-build-deployment](https://github.com/JulianZDing/julianzding.github.io/actions/workflows/pages/pages-build-deployment/badge.svg?branch=main)](https://github.com/JulianZDing/julianzding.github.io/actions/workflows/pages/pages-build-deployment)
 
 Source code for Julian Ding's personal website :)
 
